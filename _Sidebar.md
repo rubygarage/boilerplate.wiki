@@ -1,3 +1,5 @@
+[Home](https://github.com/rubygarage/boilerplate/wiki)
+
 [Basic application features](https://github.com/rubygarage/boilerplate/wiki/Basic-application-features)
 
 [Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)
