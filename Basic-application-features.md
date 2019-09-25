@@ -1,5 +1,5 @@
 * Authentication
-  * Registration
+  * [Registration](https://github.com/rubygarage/boilerplate/wiki/User-Registration)
   * Verification
   * Reset password
   * Session
