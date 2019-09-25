@@ -1,0 +1,1 @@
+Basic user registration feature. It consists of 1 endpoint.
