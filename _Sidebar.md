@@ -7,8 +7,9 @@
   * [Reset password](https://github.com/rubygarage/boilerplate/wiki/Reset-user-password-feature)
 
 **[Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)**
-* [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
-* [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
+* **Users**
+  * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
+  * [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
 
 **[Macroses](https://github.com/rubygarage/boilerplate/wiki/Macroses)**
 * [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
