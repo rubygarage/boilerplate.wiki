@@ -1,5 +1,5 @@
 ## Synopsis
-The point of this macros is setting semantic into context. Semantic uses for handling http statuses into `ApplicationEndpoint`
+The point of this macros is setting semantic into context. Semantic uses for handling http statuses into `ApplicationEndpoint`.
 
 ## Examples of usage
 
