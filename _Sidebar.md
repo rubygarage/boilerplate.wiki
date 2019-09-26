@@ -19,7 +19,7 @@
 **[Macroses](https://github.com/rubygarage/boilerplate/wiki/Macroses)**
 * [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
 * Macro::Assign
-* Macro::Contract::Schema
+* [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
 * Macro::LinksBuilder
 * Macro::Model
 * Macro::ModelDecorator
