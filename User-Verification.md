@@ -1,4 +1,8 @@
-This is basic user verification feature. It consists of 1 endpoint: **GET** `/api/v1/users/verification`
+This is basic user verification feature. It consists of 1 endpoint.
+
+## GET `/api/v1/users/verification`
+
+
 
 ## Controller
 
