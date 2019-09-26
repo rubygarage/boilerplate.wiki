@@ -2,8 +2,9 @@
 
 [Basic application features](https://github.com/rubygarage/boilerplate/wiki/Basic-application-features)
 * Authentication
-  * [Registration](https://github.com/rubygarage/boilerplate/wiki/User-Registration)
-  * [Verification](https://github.com/rubygarage/boilerplate/wiki/User-Verification)
+  * [Registration](https://github.com/rubygarage/boilerplate/wiki/User-Registration-feature)
+  * [Verification](https://github.com/rubygarage/boilerplate/wiki/User-Verification-feature)
+  * [Reset password](https://github.com/rubygarage/boilerplate/wiki/Reset-user-password-feature)
 
 [Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)
 * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
