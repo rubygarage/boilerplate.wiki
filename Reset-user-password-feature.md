@@ -70,3 +70,38 @@ end
 * CheckEmailTokenRedisEquality
 
 ## PUT `/api/v1/users/reset_password`
+
+### ResetPasswordsController#update
+
+```ruby
+module Api::V1::Users
+  class ResetPasswordsController < ApiController
+    def update
+      endpoint Api::V1::Users::ResetPasswords::Operation::Update
+    end
+  end
+end
+```
+
+
+### Operation
+
+```ruby
+module Api::V1::Users::ResetPasswords::Operation
+  class Update < ApplicationOperation
+    step Subprocess(Api::V1::Users::Lib::Operation::DecryptEmailToken), fast_track: true
+    step Subprocess(Api::V1::Users::Lib::Operation::CheckEmailTokenRedisEquality), fast_track: true
+    step Contract::Build(constant: Api::V1::Users::ResetPasswords::Contract::Update)
+    step Contract::Validate()
+    step Contract::Persist()
+    step :send_notification
+    step :destroy_redis_email_token
+    step :destroy_all_user_sessions
+  end
+end
+```
+
+### Used nested & macroses
+
+* [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
+* CheckEmailTokenRedisEquality
