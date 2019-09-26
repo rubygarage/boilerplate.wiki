@@ -4,7 +4,7 @@ This is basic user verification feature. It consists of 1 endpoint.
 
 The point of this endpoint is provide accepting user verification link.
 
-## Controller
+### VerificationsController#show
 
 ```ruby
 module Api::V1::Users
@@ -16,7 +16,7 @@ module Api::V1::Users
 end
 ```
 
-## Operation
+### Operation
 
 ```ruby
 module Api::V1::Users::Verifications::Operation
@@ -31,7 +31,7 @@ module Api::V1::Users::Verifications::Operation
 end
 ```
 
-## Used nested & macroses
+### Used nested & macroses
 
 * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken#synopsis)
 * Macro::AddContractError
