@@ -21,4 +21,4 @@ end
 * Macro::Contract::Schema
 * Macro::Assign
 * [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
-* Macro::Semantic
+* [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
