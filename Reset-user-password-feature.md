@@ -66,7 +66,7 @@ end
 
 ### Used nested & macroses
 
-* DecryptEmailToken
+* [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
 * CheckEmailTokenRedisEquality
 
 ## PUT `/api/v1/users/reset_password`
