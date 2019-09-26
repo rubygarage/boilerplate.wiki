@@ -13,4 +13,4 @@ end
 
 ## Used nested & macroses
 
-* Macro::AddContractError
+* [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
