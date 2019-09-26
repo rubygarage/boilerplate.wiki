@@ -8,7 +8,10 @@
 
 **[Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)**
 * **Global**
-  
+  * Filtering
+  * Sorting
+  * Inclusion
+  * Pagination
 * **Users**
   * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
   * [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
