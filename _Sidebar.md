@@ -1,6 +1,6 @@
 [Home](https://github.com/rubygarage/boilerplate/wiki)
 
-[Basic application features](https://github.com/rubygarage/boilerplate/wiki/Basic-application-features)
+**[Basic application features](https://github.com/rubygarage/boilerplate/wiki/Basic-application-features)**
 * **Authentication**
   * [Registration](https://github.com/rubygarage/boilerplate/wiki/User-Registration-feature)
   * [Verification](https://github.com/rubygarage/boilerplate/wiki/User-Verification-feature)
