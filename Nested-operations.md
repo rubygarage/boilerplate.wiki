@@ -12,5 +12,5 @@
 
 | Operation | Description |
 | --- | --- |
-| `Api::V1::Users::Lib::Operation::DecryptEmailToken` | Sets model from decrypted jwt email token payload |
+| [`Api::V1::Users::Lib::Operation::DecryptEmailToken`](http://localhost) | Sets model from decrypted jwt email token payload |
 | `Api::V1::Users::Lib::Operation::CheckEmailTokenRedisEquality` | Checks jwt email token redis equality |
