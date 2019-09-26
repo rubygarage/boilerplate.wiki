@@ -1,5 +1,6 @@
 | Macros | Description |
 | --- | --- |
+| [`Macro::AddContractError`]() | Provides to set custom error into `ctx['contract.name']` |
 | ```Macro::Assign``` | Provides to assign into context value from other context/context chains |
 | ```Macro::Model``` | Provides to assign model into context. Supports assign by relation chain, relation find_by |
 | ```Macro::ModelDelete``` | Provides to delete model |
