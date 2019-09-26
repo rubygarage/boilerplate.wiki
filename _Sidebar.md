@@ -8,6 +8,7 @@
 
 [Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)
 * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
+* [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
 
 [Macroses](https://github.com/rubygarage/boilerplate/wiki/Macroses)
 
