@@ -1,5 +1,7 @@
+## Synopsis
 The point of this nested operation is setting model from decrypted jwt email token payload.
 
+## Code
 ```ruby
 module Api::V1::Users::Lib::Operation
   class DecryptEmailToken < ApplicationOperation
