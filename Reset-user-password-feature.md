@@ -34,7 +34,7 @@ end
 ```
 ### Used nested & macroses
 
-* Macro::Contract::Schema
+* [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
 
 ## GET  `/api/v1/users/reset_password?email_token=jwt_email_token`
