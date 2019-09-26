@@ -36,5 +36,5 @@ end
 
 ### Used nested & macroses
 
-* Macro::Semantic
+* [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
 * Macro::Renderer
