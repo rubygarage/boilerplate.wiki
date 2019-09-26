@@ -11,7 +11,7 @@
 * [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
 
 [Macroses](https://github.com/rubygarage/boilerplate/wiki/Macroses)
-* Macro::AddContractError
+* [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
 * Macro::Assign
 * Macro::Contract::Schema
 * Macro::LinksBuilder
