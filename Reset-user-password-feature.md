@@ -104,4 +104,4 @@ end
 ### Used nested & macroses
 
 * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
-* CheckEmailTokenRedisEquality
+* [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
