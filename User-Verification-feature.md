@@ -34,4 +34,4 @@ end
 ### Used nested & macroses
 
 * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken#synopsis)
-* Macro::AddContractError
+* [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
