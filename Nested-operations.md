@@ -1,3 +1,5 @@
+## Global nested operations
+
 | Operation | Description | HTTP request example |
 | --- | --- | --- |
 | ```Api::V1::Lib::Operation::Filtering``` | Provides JSON API filtering with ```all_filters``` as default matcher | ```GET /users?filter[email-eq]=user@email.com&filter[name-cont]=son&match=any_filters``` |
