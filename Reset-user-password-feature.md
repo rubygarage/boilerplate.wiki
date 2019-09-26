@@ -32,6 +32,10 @@ module Api::V1::Users::ResetPasswords::Operation
   end
 end
 ```
+### Used nested & macroses
+
+* Macro::Contract::Schema
+* Macro::Semantic
 
 ## GET  `/api/v1/users/reset_password?email_token=jwt_email_token`
 
@@ -60,4 +64,9 @@ module Api::V1::Users::ResetPasswords::Operation
 end
 ```
 
-**PUT**  `/api/v1/users/reset_password`
+### Used nested & macroses
+
+* DecryptEmailToken
+* CheckEmailTokenRedisEquality
+
+## PUT `/api/v1/users/reset_password`
