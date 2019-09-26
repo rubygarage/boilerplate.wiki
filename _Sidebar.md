@@ -6,6 +6,7 @@
   * [Verification](https://github.com/rubygarage/boilerplate/wiki/User-Verification)
 
 [Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)
+* [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
 
 [Macroses](https://github.com/rubygarage/boilerplate/wiki/Macroses)
 
