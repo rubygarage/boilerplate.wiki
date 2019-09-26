@@ -2,7 +2,7 @@ This is basic user verification feature. It consists of 1 endpoint.
 
 ## GET `/api/v1/users/verification`
 
-
+The point of this endpoint is provide accepting user verification link.
 
 ## Controller
 
@@ -31,7 +31,7 @@ module Api::V1::Users::Verifications::Operation
 end
 ```
 
-## Nested & macroses
+## Used nested & macroses
 
 * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken#synopsis)
 * Macro::AddContractError
