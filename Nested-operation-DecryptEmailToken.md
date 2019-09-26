@@ -15,3 +15,10 @@ module Api::V1::Users::Lib::Operation
   end
 end
 ```
+
+## Used nested & macroses
+
+* Macro::Contract::Schema
+* Macro::Assign
+* Macro::AddContractError
+* Macro::Semantic
