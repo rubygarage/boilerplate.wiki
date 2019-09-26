@@ -1,6 +1,9 @@
-This is basic user registration feature. It consists of 1 endpoint: **POST** `/api/v1/users/registration`
+This is basic user registration feature. It consists of 1 endpoint.
 
-**Controller**
+## POST `/api/v1/users/registration`
+
+### RegistrationsController#create
+
 ```ruby
 module Api::V1::Users
   class RegistrationsController < ApiController
@@ -11,7 +14,8 @@ module Api::V1::Users
 end
 ```
 
-**Operation**
+### Operation
+
 ```ruby
 module Api::V1::Users::Registrations::Operation
   class Create < ApplicationOperation
@@ -26,3 +30,9 @@ module Api::V1::Users::Registrations::Operation
   end
 end
 ```
+
+
+### Used nested & macroses
+
+* Macro::Semantic
+* Macro::Renderer
