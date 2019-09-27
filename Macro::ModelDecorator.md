@@ -1,6 +1,6 @@
 ## Synopsis
 
-Provides to decorate model with specified decorator. Supports object or collection as model
+Provides to decorate model with specified decorator. Supports object or collection as model.
 
 ## Examples of usage
 
