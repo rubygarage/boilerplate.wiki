@@ -25,7 +25,7 @@
 * Macro::ModelDecorator
 * Macro::ModelDelete
 * Macro::ModelDestroy
-* Macro::Renderer
+* [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
 
 [Services](https://github.com/rubygarage/boilerplate/wiki/Services)
