@@ -12,7 +12,7 @@
   * Sorting
   * Inclusion
   * Pagination
-* **Users**
+* #### Users
   * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
   * [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
 
