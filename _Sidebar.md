@@ -24,8 +24,8 @@
 * [Macro::LinksBuilder](https://github.com/rubygarage/boilerplate/wiki/Macro::LinksBuilder)
 * Macro::Model
 * [Macro::ModelDecorator](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDecorator)
-* Macro::ModelDelete
-* Macro::ModelDestroy
+* [Macro::ModelDelete](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDelete)
+* [Macro::ModelDestroy](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDestroy)
 * [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
 
