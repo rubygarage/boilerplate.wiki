@@ -21,7 +21,7 @@
 * [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
 * [Macro::Assign](https://github.com/rubygarage/boilerplate/wiki/Macro::Assign)
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
-* Macro::LinksBuilder
+* [Macro::LinksBuilder](https://github.com/rubygarage/boilerplate/wiki/Macro::LinksBuilder)
 * Macro::Model
 * Macro::ModelDecorator
 * Macro::ModelDelete
