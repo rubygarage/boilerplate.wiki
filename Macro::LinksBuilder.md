@@ -10,7 +10,7 @@ Provides to proxy resource path to `Service::JsonApi::Paginator` and sets compos
 ```ruby
 class SomeOperation < ApplicationOperation
   step :set_model
-  step Subprocess(Api::V1::Lib::Operation::Pagination)
+  step Subprocess(Api::V1::Lib::Operation::Pagination) # sets ctx[:pagy]
   step Macro::LinksBuilder(resource_path: :some_path)
   step Macro::Renderer()
 end
@@ -21,7 +21,7 @@ end
 ```ruby
 class SomeOperation < ApplicationOperation
   step :set_model
-  step Subprocess(Api::V1::Lib::Operation::Pagination)
+  step Subprocess(Api::V1::Lib::Operation::Pagination) # sets ctx[:pagy]
   step Macro::LinksBuilder(resource_path: :some_path, ids: %i[resource_name_id])
   step Macro::Renderer()
 end
