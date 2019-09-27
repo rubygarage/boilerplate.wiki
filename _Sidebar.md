@@ -7,7 +7,7 @@
   * [Reset password](https://github.com/rubygarage/boilerplate/wiki/Reset-user-password-feature)
 
 ### [Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)
-* **Global**
+* #### Global
   * Filtering
   * Sorting
   * Inclusion
