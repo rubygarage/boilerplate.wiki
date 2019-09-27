@@ -99,7 +99,8 @@ end
 module Api::V1::Users::Sessions::Refreshes::Operation
   class Create < ApplicationOperation
     step Rescue(JWTSessions::Errors::Unauthorized) {
-      step :refresh_user_tokens # also user session will be destroyed if detected attempt to refresh unexpired access
+      step :refresh_user_tokens # sets new tokens bundle into context
+      # also user session will be destroyed if detected attempt to refresh unexpired access
     }
     fail Macro::Semantic(failure: :forbidden)
     step Macro::Semantic(success: :created)
