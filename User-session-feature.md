@@ -54,7 +54,7 @@ module Api::V1::Users
     def destroy
       authorize_refresh_request! # authorize by X-Refresh-Token in headers
       endpoint Api::V1::Users::Sessions::Operation::Destroy,
-        options: { found_token: found_token } # passes refresh token to operation
+               options: { found_token: found_token } # passes refresh token to operation
     end
   end
 end
@@ -75,3 +75,39 @@ end
 ### Used nested & macroses
 
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
+
+## POST `/api/v1/users/session/refresh`
+
+The point of this endpoint is refresh user session by X-Refresh-Token.
+
+### RefreshesController#create
+
+```ruby
+class RefreshesController < ApiController
+    def create
+      authorize_refresh_request!  # authorize by X-Refresh-Token in headers
+      endpoint Api::V1::Users::Sessions::Refreshes::Operation::Create,
+               options: { found_token: found_token, payload: payload }  # passes refresh token and payload to operation
+    end
+  end
+end
+```
+
+### Operation
+
+```ruby
+module Api::V1::Users::Sessions::Refreshes::Operation
+  class Create < ApplicationOperation
+    step Rescue(JWTSessions::Errors::Unauthorized) {
+      step :refresh_user_tokens # also user session will be destroyed if detected attempt to refresh unexpired access
+    }
+    fail Macro::Semantic(failure: :forbidden)
+    step Macro::Semantic(success: :created)
+    step Macro::Renderer(meta: :tokens)
+  end
+end
+```
+### Used nested & macroses
+
+* [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
+* [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
