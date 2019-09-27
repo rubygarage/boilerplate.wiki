@@ -18,7 +18,11 @@ end
 
 ```ruby
 class SomeOperation < ApplicationOperation
-  step Macro::Assign(to: :model, path: %i[current_account not_existing_method], try: true) # ctx[:model] => nil
+  step Macro::Assign(
+    to: :model,
+    path: %i[current_account not_existing_method],
+    try: true
+  ) # ctx[:model] => nil
 end
 ```
 
