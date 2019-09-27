@@ -19,6 +19,6 @@ end
 ## Used nested & macroses
 
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
-* Macro::Assign
+* [Macro::Assign](https://github.com/rubygarage/boilerplate/wiki/Macro::Assign)
 * [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
