@@ -1,12 +1,12 @@
 ### [Home](https://github.com/rubygarage/boilerplate/wiki)
 
-**[Basic application features](https://github.com/rubygarage/boilerplate/wiki/Basic-application-features)**
+### [Basic application features](https://github.com/rubygarage/boilerplate/wiki/Basic-application-features)
 * **Authentication**
   * [Registration](https://github.com/rubygarage/boilerplate/wiki/User-Registration-feature)
   * [Verification](https://github.com/rubygarage/boilerplate/wiki/User-Verification-feature)
   * [Reset password](https://github.com/rubygarage/boilerplate/wiki/Reset-user-password-feature)
 
-**[Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)**
+### [Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)
 * **Global**
   * Filtering
   * Sorting
@@ -16,7 +16,7 @@
   * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
   * [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
 
-**[Macroses](https://github.com/rubygarage/boilerplate/wiki/Macroses)**
+### [Macroses](https://github.com/rubygarage/boilerplate/wiki/Macroses)
 * [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
 * [Macro::Assign](https://github.com/rubygarage/boilerplate/wiki/Macro::Assign)
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
@@ -28,8 +28,8 @@
 * [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
 
-[Services](https://github.com/rubygarage/boilerplate/wiki/Services)
+### [Services](https://github.com/rubygarage/boilerplate/wiki/Services)
 
-[Basic application classes](https://github.com/rubygarage/boilerplate/wiki/Basic-application-classes)
+### [Basic application classes](https://github.com/rubygarage/boilerplate/wiki/Basic-application-classes)
 
-[Run with Docker](https://github.com/rubygarage/boilerplate/wiki/Run-with-Docker)
+### [Run with Docker](https://github.com/rubygarage/boilerplate/wiki/Run-with-Docker)
