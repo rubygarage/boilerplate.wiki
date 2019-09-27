@@ -23,7 +23,7 @@
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
 * [Macro::LinksBuilder](https://github.com/rubygarage/boilerplate/wiki/Macro::LinksBuilder)
 * Macro::Model
-* Macro::ModelDecorator
+* [Macro::ModelDecorator](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDecorator)
 * Macro::ModelDelete
 * Macro::ModelDestroy
 * [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
