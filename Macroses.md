@@ -5,7 +5,7 @@
 | ```Macro::Model``` | Provides to assign model into context. Supports assign by relation chain, relation find_by |
 | ```Macro::ModelDelete``` | Provides to delete model |
 | ```Macro::ModelDestroy``` | Provides to destroy model |
-| ```Macro::ModelDecorator``` | Provides to decorate model with specified decorator. Supports object or collection as model |
+| [`Macro::ModelDecorator`](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDecorator) | Provides to decorate model with specified decorator. Supports object or collection as model |
 | [`Macro::LinksBuilder`](https://github.com/rubygarage/boilerplate/wiki/Macro::LinksBuilder) | Provides to proxy resource path to ```Service::JsonApi::Paginator``` and sets composed links into context |
 | [`Macro::Renderer`](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer) | Provides to render operation result with specified serializer with strict following Jsonapi specification |
 | [`Macro::Contract::Schema`](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema) | Provides to use ```Dry::Validation.Schema``` as operation contract |
