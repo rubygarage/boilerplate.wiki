@@ -1,4 +1,4 @@
-[Home](https://github.com/rubygarage/boilerplate/wiki)
+### [Home](https://github.com/rubygarage/boilerplate/wiki)
 
 **[Basic application features](https://github.com/rubygarage/boilerplate/wiki/Basic-application-features)**
 * **Authentication**
