@@ -22,7 +22,7 @@
 * [Macro::Assign](https://github.com/rubygarage/boilerplate/wiki/Macro::Assign)
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
 * [Macro::LinksBuilder](https://github.com/rubygarage/boilerplate/wiki/Macro::LinksBuilder)
-* Macro::Model
+* [Macro::Model](https://github.com/rubygarage/boilerplate/wiki/Macro::Model)
 * [Macro::ModelDecorator](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDecorator)
 * [Macro::ModelDelete](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDelete)
 * [Macro::ModelDestroy](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDestroy)
