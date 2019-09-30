@@ -14,7 +14,7 @@
   * [Filtering](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Filtering)
   * [Sorting](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Sorting)
   * [Inclusion](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Inclusion)
-  * Pagination
+  * [Pagination](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Pagination)
 * #### Users
   * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
   * [CheckEmailTokenRedisEquality](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-CheckEmailTokenRedisEquality)
