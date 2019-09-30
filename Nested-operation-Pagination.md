@@ -1,9 +1,11 @@
 ## Synopsis
-Provides JSON API pagination with offset strategy. Accepts ```AciveRelation``` or ```Array``` as collection. By default returns 25 items per page.
+Provides JSON API pagination with offset strategy. Accepts `AciveRelation` or `Array` as collection. By default returns 25 items per page.
 
 HTTP request example: `GET /users?page[number]=1&page[size]=1`
 
 ## Code
+
+PLease note, before using this nested operation you should set ctx[:model] as `AciveRelation` or `Array`.
 
 ```ruby
 module Api::V1::Lib::Operation
