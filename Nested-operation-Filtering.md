@@ -1,5 +1,5 @@
 ## Synopsis
-Provides JSON API filtering with `all_filters` as default matcher
+Provides JSON API filtering with `all_filters` as default matcher.
 
 HTTP request example: `GET /users?filter[email-eq]=user@email.com&filter[name-cont]=son&match=any_filters`
 
