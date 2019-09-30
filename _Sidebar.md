@@ -12,7 +12,7 @@
 ### [Nested operations](https://github.com/rubygarage/boilerplate/wiki/Nested-operations)
 * #### Global
   * [Filtering](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Filtering)
-  * Sorting
+  * [Sorting](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Sorting)
   * [Inclusion](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Inclusion)
   * Pagination
 * #### Users
