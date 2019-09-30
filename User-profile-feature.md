@@ -31,5 +31,5 @@ end
 ### Used nested & macroses
 
 * [Macro::Assign](https://github.com/rubygarage/boilerplate/wiki/Macro::Assign)
-* Inclusion
+* [Inclusion](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Inclusion)
 * [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
