@@ -4,15 +4,7 @@ Provides JSON API filtering with `all_filters` as default matcher
 HTTP request example: `GET /users?filter[email-eq]=user@email.com&filter[name-cont]=son&match=any_filters`
 
 ## Code
-Before using this nested operation you should set `ctx[:available_columns]` with `ColumnsBuilder`:
-```ruby
-ctx[:available_columns] = Api::V1::Lib::Service::JsonApi::ColumnsBuilder.call(
-  [
-    { name: :attr_1, filterable: true, sortable: false }, # by default type: :string
-    { name: :attr_1, type: :number, filterable: true, sortable: true }
-  ]
-)
-```
+Before using this nested operation you should set `ctx[:available_columns]` with [`ColumnsBuilder`](https://github.com/rubygarage/boilerplate/wiki/Service-ColumnsBuilder):
 
 ```ruby
 module Api::V1::Lib::Operation
@@ -39,4 +31,4 @@ end
 
 ## Dependent from
 
-* ColumnsBuilder
+* [ColumnsBuilder](https://github.com/rubygarage/boilerplate/wiki/Service-ColumnsBuilder)
