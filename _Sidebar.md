@@ -32,6 +32,7 @@
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
 
 ### [Services](https://github.com/rubygarage/boilerplate/wiki/Services)
+* [ColumnsBuilder](https://github.com/rubygarage/boilerplate/wiki/Service-ColumnsBuilder)
 
 ### [Basic application classes](https://github.com/rubygarage/boilerplate/wiki/Basic-application-classes)
 
