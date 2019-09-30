@@ -36,3 +36,7 @@ end
 ## Used nested & macroses
 
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
+
+## Dependent from
+
+* ColumnsBuilder
