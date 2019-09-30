@@ -7,7 +7,9 @@ HTTP request example: `GET /users?sort=name,-age`
 Before using this nested operation you should set `ctx[:available_columns]` with [`ColumnsBuilder`](https://github.com/rubygarage/boilerplate/wiki/Service-ColumnsBuilder):
 
 ```ruby
-step :sort_params_passed?, Output(:failure) => End(:success)
+module Api::V1::Lib::Operation
+  class Sorting < ApplicationOperation
+    step :sort_params_passed?, Output(:failure) => End(:success)
     step Macro::Contract::Schema(Api::V1::Lib::Contract::SortingPreValidation, name: :uri_query)
     step Contract::Validate(name: :uri_query)
     step :set_validation_dependencies
