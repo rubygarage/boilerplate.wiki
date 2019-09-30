@@ -13,7 +13,7 @@
 * #### Global
   * Filtering
   * Sorting
-  * Inclusion
+  * [Inclusion](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-Inclusion)
   * Pagination
 * #### Users
   * [DecryptEmailToken](https://github.com/rubygarage/boilerplate/wiki/Nested-operation-DecryptEmailToken)
