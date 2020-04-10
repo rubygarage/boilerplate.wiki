@@ -21,6 +21,10 @@ end
 ```ruby
 module Api::V1::Users::Registrations::Operation
   class Create < ApplicationOperation
+    step Macro::Inject(
+      jwt: 'services.email_token',
+      worker: Api::V1::Users::Registrations::Worker::EmailConfirmation
+    )
     step Model(Account, :new)
     step Contract::Build(constant: Api::V1::Users::Registrations::Contract::Create)
     step Contract::Validate()
@@ -36,5 +40,6 @@ end
 
 ### Used nested & macroses
 
+* [Macro::Inject](https://github.com/rubygarage/boilerplate/wiki/Macro::Inject)
 * [Macro::Semantic](https://github.com/rubygarage/boilerplate/wiki/Macro::Semantic)
 * [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
