@@ -25,7 +25,7 @@
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
 * [Macro::LinksBuilder](https://github.com/rubygarage/boilerplate/wiki/Macro::LinksBuilder)
 * [Macro::Model](https://github.com/rubygarage/boilerplate/wiki/Macro::Model)
-* [Macro::ModelDecorator](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDecorator)
+* [Macro::Decorate](https://github.com/rubygarage/boilerplate/wiki/Macro::Decorate)
 * [Macro::ModelDelete](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDelete)
 * [Macro::ModelDestroy](https://github.com/rubygarage/boilerplate/wiki/Macro::ModelDestroy)
 * [Macro::Renderer](https://github.com/rubygarage/boilerplate/wiki/Macro::Renderer)
