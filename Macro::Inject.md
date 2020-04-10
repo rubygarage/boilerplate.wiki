@@ -21,7 +21,8 @@ end
 
 ```ruby
 class SomeOperation < ApplicationOperation
-  step Macro::Inject(some_dependency: SomeDependency, other_dependency: OtherDependency) # ctx[:some_dependency], ctx[:other_dependency] = SomeDependency, OtherDependency
+  step Macro::Inject(some_dependency: SomeDependency, other_dependency: OtherDependency)
+  # ctx[:some_dependency], ctx[:other_dependency] = SomeDependency, OtherDependency
 end
 ```
 
@@ -29,6 +30,7 @@ end
 
 ```ruby
 class SomeOperation < ApplicationOperation
-  step Macro::Inject(some_dependency: 'some_namespace.some_dependency', other_dependency: OtherDependency) # ctx[:some_dependency], ctx[:other_dependency] = SomeDependency, OtherDependency
+  step Macro::Inject(some_dependency: 'some_namespace.some_dependency', other_dependency: OtherDependency)
+  # ctx[:some_dependency], ctx[:other_dependency] = SomeDependency, OtherDependency
 end
 ```
