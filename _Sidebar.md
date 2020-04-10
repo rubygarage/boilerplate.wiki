@@ -23,6 +23,7 @@
 * [Macro::AddContractError](https://github.com/rubygarage/boilerplate/wiki/Macro::AddContractError)
 * [Macro::Assign](https://github.com/rubygarage/boilerplate/wiki/Macro::Assign)
 * [Macro::Contract::Schema](https://github.com/rubygarage/boilerplate/wiki/Macro::Contract::Schema)
+* [Macro::Inject](https://github.com/rubygarage/boilerplate/wiki/Macro::Inject)
 * [Macro::LinksBuilder](https://github.com/rubygarage/boilerplate/wiki/Macro::LinksBuilder)
 * [Macro::Model](https://github.com/rubygarage/boilerplate/wiki/Macro::Model)
 * [Macro::Decorate](https://github.com/rubygarage/boilerplate/wiki/Macro::Decorate)
