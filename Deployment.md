@@ -1,3 +1,16 @@
+Technology Stach:
+- [AWS Cloud](https://aws.amazon.com/)
+- [Terraform Cloud](https://www.terraform.io/cloud)
+- [Docker](https://www.docker.com/)
+- [CircleCI](https://circleci.com/)
+- [Terraform](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
+
+Resources:
+- [Docker](https://github.com/rubygarage/boilerplate/tree/feature/add-terraform/.docker) for each env
+- [Terraform](https://github.com/rubygarage/boilerplate/tree/feature/add-terraform/.terraform) for each env
+- [Deploy scripts](https://github.com/rubygarage/boilerplate/tree/feature/add-terraform/.deploy) for each env
+
+How to setup and deploy:
 1) Setup `[Terraform CLI 12.X](https://learn.hashicorp.com/tutorials/terraform/install-cli)`
 2) Add next credentials (`REGION`, `ACCESS_KEY`, `ACCESS_SECRET_KEY`) to
   - `~/.aws/credentials`
