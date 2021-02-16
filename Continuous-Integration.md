@@ -1,6 +1,6 @@
 At that moment we are using [CircleCI](https://circleci.com/) for continuous integration purposes.
 
-The configuration file could be found in the [`.circleci`](https://github.com/rubygarage/boilerplate/tree/feature/add-terraform/.circleci) directory.
+The configuration file could be found in the [`.circleci`](https://github.com/rubygarage/boilerplate/tree/develop/.circleci) directory.
 
 Let's take a closer look at this:
 
