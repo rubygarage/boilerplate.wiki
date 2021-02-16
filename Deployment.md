@@ -1,8 +1,8 @@
 ### Resources
 
-- [Docker](https://github.com/rubygarage/boilerplate/tree/feature/add-terraform/.docker) for each env
-- [Terraform](https://github.com/rubygarage/boilerplate/tree/feature/add-terraform/.terraform) for each env
-- [Deploy scripts](https://github.com/rubygarage/boilerplate/tree/feature/add-terraform/.deploy) for each env
+- [Docker](https://github.com/rubygarage/boilerplate/tree/develop/.docker) for each env
+- [Terraform](https://github.com/rubygarage/boilerplate/tree/develop/.terraform) for each env
+- [Deploy scripts](https://github.com/rubygarage/boilerplate/tree/develop/.deploy) for each env
 
 
 ## How to deploy?
